@@ -282,3 +282,9 @@ FAQs： <https://github.com/zhayujie/chatgpt-on-wechat/wiki/FAQs>
 ## 联系
 
 欢迎提交PR、Issues，以及Star支持一下。程序运行遇到问题可以查看 [常见问题列表](https://github.com/zhayujie/chatgpt-on-wechat/wiki/FAQs) ，其次前往 [Issues](https://github.com/zhayujie/chatgpt-on-wechat/issues) 中搜索。参与更多讨论可加入技术交流群。
+
+## 本分支的许可
+
+上游代码沿用 [MIT](LICENSE)。[此前版本](https://github.com/jom-io/chatgpt-on-wechat/tree/eb809055d49efcc2036f7d89088aea7b50097162) 的授权保持不变。
+
+自本声明加入之日起，`jom-io` 在此分支新增且拥有版权的内容适用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSES/MITNC-1.0.txt)。第三方内容保留各自的许可。
